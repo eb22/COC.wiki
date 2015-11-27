@@ -1,0 +1,3 @@
+COC is a plugin by EthanPlayz, a minecraft coder. The first objective we need to accomplish is the base. Like creating the Main Java Classes, player messages, ect. The commands like EX: /coc raid or /coc view. Or maybe even /coc collectgembox. We need to do those **AFTER********** the player messages; There will be join messages like PLAYER has joined a clan called (whatever) or join messages to the whole game. But this will take a while and we need to put ALOT of effort in to it.
+
+~Ethan
